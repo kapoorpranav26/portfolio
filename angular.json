@@ -26,9 +26,11 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.scss"
-            ],
+          "styles": [
+  "node_modules/bootstrap-icons/font/bootstrap-icons.css",
+  "node_modules/aos/dist/aos.css",
+  "src/styles.scss"
+],
             "server": "src/main.server.ts",
             "outputMode": "server",
             "ssr": {
@@ -92,5 +94,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "5abc7907-b942-421c-be2e-d4c8a04f541d"
   }
 }
