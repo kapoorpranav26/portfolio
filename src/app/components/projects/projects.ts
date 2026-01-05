@@ -48,6 +48,6 @@ import { CommonModule } from '@angular/common';
 })
 export class ProjectsComponent {
   projects = [
-    { id: 1, title: 'Your Real Project', tech: 'Angular', desc: 'Description from LinkedIn...' },
+    { id: 1, title: 'Inventory Management System', tech: 'MEAN', desc: 'Description from GitHub...' },
   ];
 }

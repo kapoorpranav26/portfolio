@@ -13,8 +13,8 @@ import { Component } from '@angular/core';
             <i class="bi bi-linkedin"></i>
           </a>
           
-          <a href="#" class="text-body fs-3 hover-primary"><i class="bi bi-github"></i></a>
-          <a href="mailto:pranav.kapoor@example.com" class="text-body fs-3 hover-primary"><i class="bi bi-envelope-at"></i></a>
+          <a href="https://github.com/kapoorpranav26" class="text-body fs-3 hover-primary"><i class="bi bi-github"></i></a>
+          <a href="mailto:pranav85kapoor@gmail.com" class="text-body fs-3 hover-primary"><i class="bi bi-envelope-at"></i></a>
         </div>
         
         <p class="text-body-secondary small mb-0">
