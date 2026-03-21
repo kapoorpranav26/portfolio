@@ -1,0 +1,43 @@
+/* src/styles.scss */
+
+/* 1. Import Bootstrap */
+@use "bootstrap/scss/bootstrap";
+
+/* 2. Import Icons */
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+// @use 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+/* ADD THIS LINE: */
+@import 'aos/dist/aos.css'; 
+
+/* Global Styles continue below... */
+/* 3. Global Styles for "Rich UI" feel */
+:root {
+  --bs-body-font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Glassmorphism utility we will use in the Navbar */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Dark mode override for glass effect */
+[data-bs-theme="dark"] .glass-effect {
+  background: rgba(33, 37, 41, 0.85);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+/* Gradient Text */
+.text-gradient {
+  background: linear-gradient(45deg, #0d6efd, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
