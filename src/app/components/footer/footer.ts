@@ -4,27 +4,29 @@ import { Component } from '@angular/core';
   selector: 'app-footer',
   standalone: true,
   template: `
-    <footer class="py-5 border-top text-center bg-body-tertiary">
-      <div class="container">
-        <h2 class="h4 fw-bold mb-4">Connect with Pranav</h2>
-        
-        <div class="d-flex justify-content-center gap-4 mb-4">
-          <a href="https://www.linkedin.com/in/pranav-kapoor-332242266/" target="_blank" class="text-body fs-3 hover-primary">
+    <footer class="site-footer">
+      <div class="container-narrow d-flex flex-column flex-sm-row align-items-center justify-content-between gap-2">
+        <p class="footer-text">
+          &copy; {{ year }} Pranav Kapoor
+        </p>
+        <div class="d-flex align-items-center gap-3">
+          <a href="https://www.linkedin.com/in/pranav-kapoor-332242266/" target="_blank" class="footer-link" title="LinkedIn">
             <i class="bi bi-linkedin"></i>
           </a>
-          
-          <a href="https://github.com/kapoorpranav26" class="text-body fs-3 hover-primary"><i class="bi bi-github"></i></a>
-          <a href="mailto:pranav85kapoor@gmail.com" class="text-body fs-3 hover-primary"><i class="bi bi-envelope-at"></i></a>
+          <a href="https://gitlab.com/kapoorpranav26" target="_blank" class="footer-link" title="GitLab">
+            <i class="bi bi-gitlab"></i>
+          </a>
+          <a href="mailto:pranav85kapoor@gmail.com" class="footer-link" title="Email">
+            <i class="bi bi-envelope-at-fill"></i>
+          </a>
         </div>
-        
-        <p class="text-body-secondary small mb-0">
-          &copy; {{ year }} Pranav Kapoor. All rights reserved.
-        </p>
       </div>
     </footer>
   `,
   styles: [`
-    .hover-primary:hover { color: var(--bs-primary) !important; transition: color 0.3s; }
+    :host {
+      display: block;
+    }
   `]
 })
 export class FooterComponent {
