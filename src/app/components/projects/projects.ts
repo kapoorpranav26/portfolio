@@ -82,6 +82,14 @@ export class ProjectsComponent {
       techStack: ['Node.js', 'Express', 'REST API', 'JWT'],
       icon: 'bi-hdd-rack',
       url: 'https://gitlab.com/kapoorpranav26/fintech-backend'
+    },
+    {
+      id: 4,
+      title: 'Moodify',
+      description: 'An AI-driven Spotify companion app that automatically organizes your music library and generates hyper-personalized playlists based on your exact mood.',
+      techStack: ['Next.js', 'React', 'Gemini AI', 'Spotify API'],
+      icon: 'bi-spotify',
+      url: 'https://github.com/kapoorpranav26/moodify'
     }
   ];
 }

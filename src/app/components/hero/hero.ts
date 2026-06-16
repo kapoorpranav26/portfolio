@@ -38,6 +38,9 @@ import { isPlatformBrowser } from '@angular/common';
           <a href="#projects" class="btn-accent">
             <i class="bi bi-code-slash"></i> View Projects
           </a>
+          <a href="https://github.com/kapoorpranav26" target="_blank" class="btn-ghost">
+            <i class="bi bi-github"></i> GitHub
+          </a>
           <a href="https://gitlab.com/kapoorpranav26" target="_blank" class="btn-ghost">
             <i class="bi bi-gitlab"></i> GitLab
           </a>
@@ -59,7 +62,8 @@ export class HeroComponent implements OnInit, OnDestroy {
 
   roles = [
     'Full-Stack Developer',
-    'Angular Engineer',
+    'Angular & React Engineer',
+    'Next.js Developer',
     'Node.js Developer',
     'DevOps Enthusiast',
   ];

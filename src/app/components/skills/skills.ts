@@ -53,12 +53,12 @@ export class SkillsComponent {
     {
       title: 'Frontend',
       icon: 'bi-window-stack',
-      skills: ['Angular', 'TypeScript', 'RxJS', 'HTML5', 'SCSS / CSS3', 'Bootstrap', 'Chart.js']
+      skills: ['Angular', 'React', 'Next.js', 'TypeScript', 'RxJS', 'HTML5', 'SCSS / CSS3', 'Bootstrap', 'Chart.js']
     },
     {
       title: 'Backend',
       icon: 'bi-server',
-      skills: ['Node.js', 'Express.js', 'Socket.io', 'REST APIs', 'JWT Auth', 'MongoDB']
+      skills: ['Node.js', 'Express.js', 'Socket.io', 'REST APIs', 'JWT Auth', 'MongoDB', 'Gemini AI']
     },
     {
       title: 'DevOps & Tools',
