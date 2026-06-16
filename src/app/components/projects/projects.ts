@@ -8,7 +8,6 @@ interface Project {
   techStack: string[];
   icon: string;
   url: string;
-  platform?: string;
 }
 
 @Component({
@@ -42,7 +41,7 @@ interface Project {
                     }
                   </div>
                   <a [href]="project.url" target="_blank" class="project-link">
-                    View on {{ project.platform || 'GitHub' }} <i class="bi bi-arrow-right"></i>
+                    View on GitHub <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
               </div>

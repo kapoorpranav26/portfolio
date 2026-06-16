@@ -13,7 +13,7 @@ import { Component } from '@angular/core';
           <a href="https://www.linkedin.com/in/pranav-kapoor-332242266/" target="_blank" class="footer-link" title="LinkedIn">
             <i class="bi bi-linkedin"></i>
           </a>
-          <a href="https://github.com/kapoorpranav26" target="_blank" class="footer-link" title="GitHub">
+          <a href="https://gitlab.com/kapoorpranav26" target="_blank" class="footer-link" title="GitHub">
             <i class="bi bi-github"></i>
           </a>
           <a href="mailto:pranav85kapoor@gmail.com" class="footer-link" title="Email">

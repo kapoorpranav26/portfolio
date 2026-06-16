@@ -26,7 +26,7 @@ import { Component } from '@angular/core';
                target="_blank" class="social-link" title="LinkedIn">
               <i class="bi bi-linkedin"></i>
             </a>
-            <a href="https://github.com/kapoorpranav26"
+            <a href="https://gitlab.com/kapoorpranav26"
                target="_blank" class="social-link" title="GitHub">
               <i class="bi bi-github"></i>
             </a>
