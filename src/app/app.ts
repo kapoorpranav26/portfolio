@@ -27,13 +27,7 @@ import AOS from 'aos';
         </div>
 
         <div class="d-flex align-items-center gap-2">
-          <button (click)="themeService.toggle()" class="nav-toggle-btn text-reset" aria-label="Toggle theme">
-            @if(themeService.darkMode()) {
-              <i class="bi bi-sun-fill text-warning fs-5"></i>
-            } @else {
-              <i class="bi bi-moon-stars-fill fs-5"></i>
-            }
-          </button>
+
 
           <button class="nav-toggle-btn text-reset d-md-none" (click)="mobileMenuOpen = !mobileMenuOpen" aria-label="Toggle menu">
             <i class="bi" [class.bi-list]="!mobileMenuOpen" [class.bi-x-lg]="mobileMenuOpen" style="font-size: 1.4rem;"></i>
