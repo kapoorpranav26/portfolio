@@ -30,10 +30,6 @@ import { Component } from '@angular/core';
                target="_blank" class="social-link" title="GitHub">
               <i class="bi bi-github"></i>
             </a>
-            <a href="https://gitlab.com/kapoorpranav26"
-               target="_blank" class="social-link" title="GitLab">
-              <i class="bi bi-gitlab"></i>
-            </a>
             <a href="mailto:pranav85kapoor@gmail.com"
                class="social-link" title="Email">
               <i class="bi bi-envelope-at-fill"></i>

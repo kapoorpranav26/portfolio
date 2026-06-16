@@ -63,7 +63,7 @@ export class SkillsComponent {
     {
       title: 'DevOps & Tools',
       icon: 'bi-gear-wide-connected',
-      skills: ['Docker', 'Docker Compose', 'Git', 'GitLab CI', 'Linux', 'Nginx']
+      skills: ['Docker', 'Docker Compose', 'Git', 'GitHub Actions', 'Linux', 'Nginx']
     },
     {
       title: 'Concepts',

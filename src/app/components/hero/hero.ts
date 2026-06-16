@@ -41,9 +41,6 @@ import { isPlatformBrowser } from '@angular/common';
           <a href="https://github.com/kapoorpranav26" target="_blank" class="btn-ghost">
             <i class="bi bi-github"></i> GitHub
           </a>
-          <a href="https://gitlab.com/kapoorpranav26" target="_blank" class="btn-ghost">
-            <i class="bi bi-gitlab"></i> GitLab
-          </a>
           <a href="https://www.linkedin.com/in/pranav-kapoor-332242266/" target="_blank" class="btn-ghost">
             <i class="bi bi-linkedin"></i> LinkedIn
           </a>

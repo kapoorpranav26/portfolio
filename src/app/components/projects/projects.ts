@@ -41,7 +41,7 @@ interface Project {
                     }
                   </div>
                   <a [href]="project.url" target="_blank" class="project-link">
-                    View on GitLab <i class="bi bi-arrow-right"></i>
+                    View on GitHub <i class="bi bi-arrow-right"></i>
                   </a>
                 </div>
               </div>
@@ -65,7 +65,7 @@ export class ProjectsComponent {
       description: 'A full-stack Progressive Web App for financial management. Features real-time data visualization with Chart.js, QR code scanning for instant payments, and offline-first architecture with Angular Service Workers.',
       techStack: ['Angular', 'Chart.js', 'PWA', 'QR Scanner', 'RxJS'],
       icon: 'bi-bank',
-      url: 'https://gitlab.com/kapoorpranav26/fintech-app'
+      url: 'https://github.com/kapoorpranav26/fintech-app'
     },
     {
       id: 2,
@@ -73,7 +73,7 @@ export class ProjectsComponent {
       description: 'A Kibana-inspired real-time log analysis platform. Streams server logs via WebSockets with traffic heatmaps, keyword tag clouds, geolocation maps, and an alert system for critical errors. Fully Dockerized.',
       techStack: ['Angular', 'Node.js', 'MongoDB', 'Socket.io', 'Docker'],
       icon: 'bi-activity',
-      url: 'https://gitlab.com/kapoorpranav26/log-stream'
+      url: 'https://github.com/kapoorpranav26/log-stream'
     },
     {
       id: 3,
@@ -81,7 +81,7 @@ export class ProjectsComponent {
       description: 'Scalable RESTful API powering the fintech platform. Built with Node.js and Express, featuring JWT authentication, transaction processing, and integration with the Angular frontend.',
       techStack: ['Node.js', 'Express', 'REST API', 'JWT'],
       icon: 'bi-hdd-rack',
-      url: 'https://gitlab.com/kapoorpranav26/fintech-backend'
+      url: 'https://github.com/kapoorpranav26/fintech-backend'
     },
     {
       id: 4,
