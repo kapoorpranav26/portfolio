@@ -14,7 +14,7 @@ import { FooterComponent } from './components/footer/footer';
   imports: [CommonModule, HeroComponent, ProjectsComponent, SkillsComponent, ContactComponent, FooterComponent],
   template: `
 
-    <header id="top">
+    <header>
       <nav class="wrap" aria-label="Main">
         <a class="brand" href="#top"><span>✳</span> PK</a>
         <a href="#projects">Projects</a>
