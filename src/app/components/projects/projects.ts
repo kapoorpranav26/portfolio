@@ -16,49 +16,38 @@ interface Project {
   standalone: true,
   imports: [CommonModule],
   template: `
-    <section class="py-5" id="projects" style="padding: var(--section-py) 0;">
-      <div class="container-narrow">
-        <div class="text-center mb-5" data-aos="fade-up">
-          <span class="section-label">Portfolio</span>
-          <h2 class="section-title">Selected Projects</h2>
-          <p class="section-description mx-auto">
-            Real-world applications I've designed and built — from full-stack fintech platforms to real-time streaming dashboards.
-          </p>
-        </div>
 
-        <div class="row g-4">
-          @for (project of projects; track project.id; let i = $index) {
-            <div class="col-md-6 col-lg-4" data-aos="fade-up" [attr.data-aos-delay]="i * 120">
-              <div class="project-card">
-                <div class="project-card-image">
-                  <i class="bi project-icon" [class]="project.icon"></i>
-                </div>
-                <div class="project-card-body">
-                  <h3 class="project-card-title">{{ project.title }}</h3>
-                  <p class="project-card-desc">{{ project.description }}</p>
-                  <div class="tech-badges">
-                    @for (tech of project.techStack; track tech) {
-                      <span class="tech-badge">{{ tech }}</span>
-                    }
-                  </div>
-                  <a [href]="project.url" target="_blank" class="project-link">
-                    View on {{ project.platform || 'GitHub' }} <i class="bi bi-arrow-right"></i>
-                  </a>
-                </div>
-              </div>
+    <section class="wrap block" id="projects">
+      <h2>Selected projects<sup>04</sup></h2>
+      <div class="grid">
+        @for (project of projects; track project.id) {
+          <a class="project" [href]="project.url" target="_blank" rel="noopener">
+            <div class="print" aria-hidden="true">
+              <svg viewBox="0 0 500 250">
+                @for (n of lines; track n) {
+                  @switch(project.id) {
+                    @case(1) { <rect [attr.x]="90+n*7" [attr.y]="110-n*4" width="156" height="96" rx="13" transform="rotate(-12 250 125)"/> }
+                    @case(2) { <path [attr.d]="'M0 '+(160+n*3)+' Q120 '+(-100+n*8)+' 240 '+(125+n*3)+' T500 '+(10+n*4)"/> }
+                    @case(3) { <path d="M100 65L250 10L400 65L250 120Z" [attr.transform]="'translate(0 '+n*5+')'"/> }
+                    @case(4) { <circle [attr.cx]="250+55*sin(n/4)" cy="125" [attr.r]="95-n*2"/> }
+                  }
+                }
+              </svg>
+              <span class="meta">0{{project.id}}</span>
             </div>
-          }
-        </div>
+            <h3>{{project.title}} <i class="bi bi-arrow-up-right"></i></h3>
+            <p>{{project.description}}</p>
+            <div class="tools">{{project.techStack.join(' · ')}}</div>
+            <b>View on {{project.platform || 'GitHub'}} ↗</b>
+          </a>
+        }
       </div>
     </section>
-  `,
-  styles: [`
-    :host {
-      display: block;
-    }
-  `]
+  `
 })
 export class ProjectsComponent {
+  lines = Array.from({length: 25}, (_, i) => i);
+  sin = Math.sin;
   projects: Project[] = [
     {
       id: 1,
