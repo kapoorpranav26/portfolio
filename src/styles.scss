@@ -44,9 +44,9 @@ sup {font:500 16px monospace;vertical-align:top;display:inline-block;margin:8px 
 .print span {position:absolute;left:18px;top:16px;color:var(--fg)}
 .print svg {fill:var(--bg);stroke:var(--fg);stroke-width:2;transition:transform .5s}
 .project {--bg:#f94c24;--fg:#231c18;display:flex;flex-direction:column}
-.project:nth-child(2) {--bg:#20211e;--fg:#d9fba6}
+.project:nth-child(2) {--bg:#0d203b;--fg:#bbddff}
 .project:nth-child(2) svg {fill:none}
-.project:nth-child(3) {--bg:#ffce57;--fg:#7a2014}
+.project:nth-child(3) {--bg:#101e18;--fg:#95eaae}
 .project:hover svg {transform:scale(1.08)}
 h3 {font-size:clamp(23px,2.2vw,32px);letter-spacing:-.05em;font-weight:600}
 h3 i {float:right;font-size:.8em}
