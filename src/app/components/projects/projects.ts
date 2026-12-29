@@ -8,7 +8,6 @@ interface Project {
   techStack: string[];
   icon: string;
   url: string;
-  platform?: string;
 }
 
 @Component({
@@ -57,7 +56,7 @@ interface Project {
             <h3>{{project.title}} <i class="bi bi-arrow-up-right"></i></h3>
             <p>{{project.description}}</p>
             <div class="tools">{{project.techStack.join(' · ')}}</div>
-            <b>{{project.platform ? 'View on ' + project.platform : 'Open ' + project.title}} ↗</b>
+            <b>Open {{project.title}} ↗</b>
           </a>
         }
       </div>
@@ -81,12 +80,11 @@ export class ProjectsComponent {
     },
     {
       id: 2,
-      title: 'Log Stream Dashboard',
-      description: 'A Kibana-inspired real-time log analysis platform. Streams server logs via WebSockets with traffic heatmaps, keyword tag clouds, geolocation maps, and an alert system for critical errors. Fully Dockerized.',
-      techStack: ['Angular', 'Node.js', 'MongoDB', 'Socket.io', 'Docker'],
+      title: 'Log Stream',
+      description: 'I built Log Stream to monitor Vaulta and Moodify. It tracks response times and error rates, flags traffic spikes and groups recurring failures. In the public demo, you can simulate an incident and trace it back to individual requests.',
+      techStack: ['Angular', 'TypeScript', 'Node.js', 'PostgreSQL', 'Vercel Functions'],
       icon: 'bi-activity',
-      url: 'https://gitlab.com/kapoorpranav26/log-stream',
-      platform: 'GitLab'
+      url: 'https://log-stream.vercel.app/'
     },
     {
       id: 3,

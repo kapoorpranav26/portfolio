@@ -48,18 +48,18 @@ import { Component } from '@angular/core';
           </div>
         </div>
         <div class="strip source">
-          <span>Angular · Node.js · Socket.io</span>
-          <a href="https://gitlab.com/kapoorpranav26/log-stream" target="_blank" rel="noopener">GitLab ↗</a>
+          <span>Angular · Node.js · PostgreSQL</span>
+          <a href="https://log-stream.vercel.app/" target="_blank" rel="noopener">Open Log Stream ↗</a>
         </div>
       </aside>
     </section>
   `
 })
 export class HeroComponent {
-  private readonly routes = ['GET /api/logs', 'GET /api/alerts', 'GET /api/traffic'];
+  private readonly routes = ['GET /api/events', 'GET /api/status'];
   requests = [64, 105, 82, 149, 91, 54, 78, 112, 190, 128, 86, 68].map((ms, i) => ({
     route: this.routes[i % this.routes.length], ms, status: 200,
-    note: ['Log entries loaded', 'Alerts loaded', 'Traffic summary loaded'][i % 3]
+    note: ['Request log loaded', 'Service health loaded'][i % 2]
   }));
   selected = 8;
   failed = false;
@@ -71,10 +71,10 @@ export class HeroComponent {
     this.failed = !this.failed;
     this.selected = this.requests.length - 1;
     this.requests[this.selected] = {
-      route: 'GET /api/traffic',
+      route: 'GET /api/status',
       ms: this.failed ? 1000 : 96,
       status: this.failed ? 504 : 200,
-      note: this.failed ? 'Gateway timeout · No response in 1s' : 'Retry succeeded · Traffic summary loaded'
+      note: this.failed ? 'Gateway timeout · No response in 1s' : 'Retry succeeded · Service health loaded'
     };
   }
 }
