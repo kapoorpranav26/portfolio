@@ -57,7 +57,7 @@ interface Project {
             <h3>{{project.title}} <i class="bi bi-arrow-up-right"></i></h3>
             <p>{{project.description}}</p>
             <div class="tools">{{project.techStack.join(' · ')}}</div>
-            <b>{{project.id === 1 ? 'Open Vaulta' : 'View on ' + (project.platform || 'GitHub')}} ↗</b>
+            <b>{{project.platform ? 'View on ' + project.platform : 'Open ' + project.title}} ↗</b>
           </a>
         }
       </div>
@@ -94,7 +94,7 @@ export class ProjectsComponent {
       description: 'An AI-driven Spotify companion app that automatically organizes your music library and generates hyper-personalized playlists based on your exact mood.',
       techStack: ['Next.js', 'React', 'Gemini AI', 'Spotify API'],
       icon: 'bi-spotify',
-      url: 'https://github.com/kapoorpranav26/moodify'
+      url: 'https://moodify-kapoorpranav26s-projects.vercel.app/'
     }
   ];
 }
