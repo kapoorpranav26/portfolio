@@ -46,8 +46,7 @@ sup {font:500 16px monospace;vertical-align:top;display:inline-block;margin:8px 
 .project {--bg:#f94c24;--fg:#231c18;display:flex;flex-direction:column}
 .project:nth-child(2) {--bg:#20211e;--fg:#d9fba6}
 .project:nth-child(2) svg {fill:none}
-.project:nth-child(3) {--bg:#ceceff;--fg:#29287a}
-.project:nth-child(4) {--bg:#ffce57;--fg:#7a2014}
+.project:nth-child(3) {--bg:#ffce57;--fg:#7a2014}
 .project:hover svg {transform:scale(1.08)}
 h3 {font-size:clamp(23px,2.2vw,32px);letter-spacing:-.05em;font-weight:600}
 h3 i {float:right;font-size:.8em}
@@ -153,4 +152,12 @@ b {margin-top:20px;font-size:14px}
   .monitor {animation:enter .8s .14s var(--ease) backwards}
   .chart span {transform-origin:bottom;animation:bars .75s .24s var(--ease) backwards}
   @keyframes bars {from {transform:scaleY(0)}}
+}
+
+.project:first-child {--bg:#0d3b34;--fg:#e6f49a;grid-column:1/-1}
+@media (min-width: 901px) {
+  .project:first-child {display:grid;grid-template-columns:1fr 1fr;column-gap:32px;align-content:center;grid-template-rows:1fr auto auto 1fr}
+  .project:first-child .print {grid-row:1/5;margin:0;display:grid;align-items:center}
+  .project:first-child h3 {align-self:end}
+  .project:first-child b {align-self:start}
 }
